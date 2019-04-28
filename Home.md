@@ -1,4 +1,4 @@
 Welcome to the demo-repository wiki!
 
 # Additional content
-_#3 Some content _
+_ ## Some content _
