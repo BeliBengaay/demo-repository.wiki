@@ -1,6 +1,6 @@
 Welcome to the demo-repository wiki!
-![Yin Yang](https://en.wikipedia.org/wiki/Yin_and_yang#/media/File:Yin_yang.svg)
 # Additional content
+![Some Image](https://4.bp.blogspot.com/-Phw8LKZ4jDY/WkPMkqhJRgI/AAAAAAAAAXE/fvTiqwlHvu8dHN6ttSvNopFJ7K-4T6VngCLcBGAs/s1600/FIDE_Logo.jpg)
 ## _some content_
 
 ***
